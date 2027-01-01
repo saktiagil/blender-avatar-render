@@ -1,0 +1,13 @@
+{
+  "name": "blender-avatar-market",
+  "owner": {
+    "name": "local"
+  },
+  "plugins": [
+    {
+      "name": "blender-avatar-render",
+      "source": "./",
+      "description": "Render and fix a Roblox avatar (Rig) in Blender from an OBJ export."
+    }
+  ]
+}
