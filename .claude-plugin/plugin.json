@@ -1,0 +1,8 @@
+{
+  "name": "blender-avatar-render",
+  "version": "0.1.0",
+  "description": "Render and fix a Roblox avatar (Rig) in Blender: face and head visibility, hair see-through, accessory textures, lighting, and saving the scene.",
+  "author": {
+    "name": "local"
+  }
+}
